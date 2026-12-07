@@ -104,7 +104,7 @@
     { "@type": "Question", "name": "Can I stay for several weeks?", "acceptedAnswer": { "@type": "Answer", "text": "Yes, stays from 1 night up to 90 nights are welcome. For 30 nights or more, contact us directly for a tailored rate." } },
     { "@type": "Question", "name": "Why should I book direct rather than through an OTA?", "acceptedAnswer": { "@type": "Answer", "text": "Booking direct gets the best available rate with no OTA booking fees, and guests deal directly with the people managing The Savile." } },
     { "@type": "Question", "name": "How is payment protected?", "acceptedAnswer": { "@type": "Answer", "text": "All online payments are taken securely through Stripe." } },
-    { "@type": "Question", "name": "Is the security deposit refundable?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. A fully refundable £350 security deposit is required, separate from the nightly rate, and refunded within 48 hours of check-out subject to the apartment being left in good order." } },
+    { "@type": "Question", "name": "Is the security deposit refundable?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. A fully refundable £300 security deposit is required, separate from the nightly rate, and refunded within 48 hours of check-out subject to the apartment being left in good order." } },
     { "@type": "Question", "name": "What is the cancellation policy?", "acceptedAnswer": { "@type": "Answer", "text": "The flexible rate allows free cancellation up to 5 days before arrival. A non-refundable rate is also available at a reduced price." } },
     { "@type": "Question", "name": "Can I contact you before booking?", "acceptedAnswer": { "@type": "Answer", "text": "Yes, guests can message via WhatsApp, call, or email at any time before booking." } }
   ]
@@ -112,12 +112,6 @@
 </script>
 </head>
 <body>
-
-<!-- RENOVATION NOTICE BANNER -->
-<div class="renovation-banner" id="renovationBanner">
-  <p>A quick note. Building work is underway on site, currently expected to continue into September. It is quiet, low-impact work, and stays booked between 25 July and 11 September receive a 15% discount as a thank you. <a href="https://wa.me/447940850170">Message us on WhatsApp</a> any time if you have questions before booking.</p>
-  <button class="renovation-banner-close" onclick="closeRenovationBanner()" aria-label="Close notice">&times;</button>
-</div>
 
 <!-- NAVIGATION -->
 <nav>
@@ -571,33 +565,33 @@
   <div class="booking-inner">
     <p class="section-eyebrow">Book Direct</p>
     <h2 class="section-title" style="color:var(--white);">Reserve your <em>stay</em></h2>
-    <p class="section-body">Book directly with us and get the best available rate — no OTA commission, no booking fees, just straightforward honest pricing. Weeknight stays from £89. Premium weekend rates apply Friday to Sunday. We are a 9.1-rated property and we respond to all enquiries promptly. Stays from 1 night up to 90 nights welcome.</p>
+    <p class="section-body">Book directly with us and get the best available rate — no OTA commission, no booking fees, just straightforward honest pricing. Weekday stays from £99, with premium rates on Friday and Saturday. Rates vary by date and demand. We are a 9.1-rated property and we respond to all enquiries promptly. Stays from 1 night up to 90 nights welcome.</p>
     <div style="margin:32px 0;">
       <div style="display:grid;grid-template-columns:repeat(2,1fr);gap:2px;max-width:560px;margin:0 auto 24px;">
         <div style="background:rgba(255,255,255,0.05);border:1px solid rgba(226,181,58,0.15);padding:20px 24px;text-align:left;">
           <div style="font-size:10px;letter-spacing:0.2em;text-transform:uppercase;color:rgba(255,255,255,0.4);margin-bottom:6px;">Monday — Thursday</div>
-          <div style="font-family:'Cormorant Garamond',serif;font-size:36px;font-weight:300;color:var(--gold-light);line-height:1;">£89</div>
+          <div style="font-family:'Cormorant Garamond',serif;font-size:36px;font-weight:300;color:var(--gold-light);line-height:1;">£99<span style="font-size:20px;"> — £105</span></div>
           <div style="font-size:11px;color:rgba(255,255,255,0.3);margin-top:4px;">per night</div>
         </div>
         <div style="background:rgba(255,255,255,0.05);border:1px solid rgba(226,181,58,0.15);padding:20px 24px;text-align:left;">
           <div style="font-size:10px;letter-spacing:0.2em;text-transform:uppercase;color:rgba(255,255,255,0.4);margin-bottom:6px;">Friday</div>
-          <div style="font-family:'Cormorant Garamond',serif;font-size:36px;font-weight:300;color:var(--gold-light);line-height:1;">£120</div>
+          <div style="font-family:'Cormorant Garamond',serif;font-size:36px;font-weight:300;color:var(--gold-light);line-height:1;">£119<span style="font-size:20px;"> — £125</span></div>
           <div style="font-size:11px;color:rgba(255,255,255,0.3);margin-top:4px;">per night</div>
         </div>
         <div style="background:rgba(226,181,58,0.08);border:1px solid rgba(226,181,58,0.3);padding:20px 24px;text-align:left;">
           <div style="font-size:10px;letter-spacing:0.2em;text-transform:uppercase;color:rgba(255,255,255,0.4);margin-bottom:6px;">Saturday</div>
-          <div style="font-family:'Cormorant Garamond',serif;font-size:36px;font-weight:300;color:var(--gold-light);line-height:1;">£135<span style="font-size:20px;"> — £165</span></div>
+          <div style="font-family:'Cormorant Garamond',serif;font-size:36px;font-weight:300;color:var(--gold-light);line-height:1;">£125<span style="font-size:20px;"> — £145</span></div>
           <div style="font-size:11px;color:rgba(255,255,255,0.3);margin-top:4px;">event pricing applies</div>
         </div>
         <div style="background:rgba(255,255,255,0.05);border:1px solid rgba(226,181,58,0.15);padding:20px 24px;text-align:left;">
           <div style="font-size:10px;letter-spacing:0.2em;text-transform:uppercase;color:rgba(255,255,255,0.4);margin-bottom:6px;">Sunday</div>
-          <div style="font-family:'Cormorant Garamond',serif;font-size:36px;font-weight:300;color:var(--gold-light);line-height:1;">£105</div>
+          <div style="font-family:'Cormorant Garamond',serif;font-size:36px;font-weight:300;color:var(--gold-light);line-height:1;">£99<span style="font-size:20px;"> — £105</span></div>
           <div style="font-size:11px;color:rgba(255,255,255,0.3);margin-top:4px;">per night</div>
         </div>
         <div style="background:rgba(255,255,255,0.05);border:1px solid rgba(226,181,58,0.15);padding:20px 24px;text-align:left;">
-          <div style="font-size:10px;letter-spacing:0.2em;text-transform:uppercase;color:rgba(255,255,255,0.4);margin-bottom:6px;">Weekly Stay (7 nights)</div>
-          <div style="font-family:'Cormorant Garamond',serif;font-size:36px;font-weight:300;color:var(--gold-light);line-height:1;">£649</div>
-          <div style="font-size:11px;color:rgba(255,255,255,0.3);margin-top:4px;">best value</div>
+          <div style="font-size:10px;letter-spacing:0.2em;text-transform:uppercase;color:rgba(255,255,255,0.4);margin-bottom:6px;">Weekly Stay (7 nights) — from</div>
+          <div style="font-family:'Cormorant Garamond',serif;font-size:36px;font-weight:300;color:var(--gold-light);line-height:1;">£735</div>
+          <div style="font-size:11px;color:rgba(255,255,255,0.3);margin-top:4px;">subject to availability</div>
         </div>
         <div style="background:rgba(255,255,255,0.05);border:1px solid rgba(226,181,58,0.15);padding:20px 24px;text-align:left;">
           <div style="font-size:10px;letter-spacing:0.2em;text-transform:uppercase;color:rgba(255,255,255,0.4);margin-bottom:6px;">Monthly (30+ nights)</div>
@@ -605,7 +599,7 @@
           <div style="font-size:11px;color:rgba(255,255,255,0.3);margin-top:4px;">enquire directly</div>
         </div>
       </div>
-      <p style="font-size:11px;color:rgba(255,255,255,0.3);text-align:center;letter-spacing:0.05em;">Saturday rates vary — higher pricing applies during major Leeds events, Headingley match days and First Direct Arena concerts.</p>
+      <p style="font-size:11px;color:rgba(255,255,255,0.3);text-align:center;letter-spacing:0.05em;">Indicative direct booking rates. Higher rates may apply during major Leeds events, Headingley match days and First Direct Arena concerts. Check your dates below for the confirmed price.</p>
     </div>
     <div class="booking-form">
       <!-- SMOOBU FULL BOOKING ENGINE -->
@@ -615,7 +609,7 @@
           <div id="apartmentIframeAll"><script type="text/javascript" src="https://login.smoobu.com/js/Settings/BookingToolIframe.js"></script><script>BookingToolIframe.initialize({"url": "https://login.smoobu.com/en/booking-tool/iframe/1737942", "baseUrl": "https://login.smoobu.com", "target": "#apartmentIframeAll"})</script></div>
         </div>
       </div>
-      <p style="font-size:12px;color:rgba(255,255,255,0.4);text-align:center;line-height:1.8;">Your nightly rate is paid securely via Stripe. A fully refundable security deposit also applies, refunded within 48 hours of check-out. Full details in our <a href="#faq" style="color:var(--gold-light);text-decoration:underline;">FAQ</a> below.</p>
+      <p style="font-size:12px;color:rgba(255,255,255,0.4);text-align:center;line-height:1.8;">Your nightly rate is paid securely via Stripe. A fully refundable £300 security deposit also applies, refunded within 48 hours of check-out. Full details in our <a href="#faq" style="color:var(--gold-light);text-decoration:underline;">FAQ</a> below.</p>
     </div>
   </div>
 </section>
@@ -658,7 +652,7 @@
     </div>
     <div style="margin-bottom:28px;">
       <h3 style="font-family:'Cormorant Garamond',serif;font-size:22px;font-weight:600;color:var(--dark);margin-bottom:8px;">Is the security deposit refundable?</h3>
-      <p style="font-size:15px;font-weight:300;line-height:1.8;color:var(--mid);">Yes. A fully refundable £350 security deposit is required to complete your reservation, separate from your nightly rate. It is refunded in full within 48 hours of check-out, subject to the apartment being left in good order.</p>
+      <p style="font-size:15px;font-weight:300;line-height:1.8;color:var(--mid);">Yes. A fully refundable £300 security deposit is required to complete your reservation, separate from your nightly rate. It is refunded in full within 48 hours of check-out, subject to the apartment being left in good order.</p>
     </div>
     <div style="margin-bottom:28px;">
       <h3 style="font-family:'Cormorant Garamond',serif;font-size:22px;font-weight:600;color:var(--dark);margin-bottom:8px;">What is the cancellation policy?</h3>
@@ -938,27 +932,6 @@
 </div>
 
 <script>
-  function closeRenovationBanner() {
-    const banner = document.getElementById('renovationBanner');
-    if (banner) banner.style.display = 'none';
-    const navEl = document.querySelector('nav');
-    if (navEl) navEl.style.top = '0';
-    try { localStorage.setItem('renovationBannerDismissed', 'true'); } catch (e) {}
-  }
-
-  document.addEventListener('DOMContentLoaded', function () {
-    const banner = document.getElementById('renovationBanner');
-    if (!banner) return;
-    let dismissed = false;
-    try { dismissed = localStorage.getItem('renovationBannerDismissed') === 'true'; } catch (e) {}
-    if (dismissed) {
-      banner.style.display = 'none';
-      return;
-    }
-    const navEl = document.querySelector('nav');
-    if (navEl) navEl.style.top = banner.offsetHeight + 'px';
-  });
-
   function toggleAbout(e) {
     e.preventDefault();
     const section = document.getElementById("about-savile");
